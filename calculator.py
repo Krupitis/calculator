@@ -17,7 +17,7 @@ def main():
 		a = float(input("First number: "))
 		op = input("Operator (+ - * /): ")
 		b = float(input("Second number: "))
-		
+
 		if op == "+":
 			print("Result:", add(a, b))
 		elif op == "-":
