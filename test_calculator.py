@@ -1,5 +1,5 @@
 import pytest
-from calculator import add, subtract, multiply, divide
+from calculator import add, subtract, multiply, divide, CircleArea
 
 @pytest.mark.parametrize("a, b, expected", [
 	(2, 3, 5), (-2, -3, -5), (0, 0, 0),
@@ -33,3 +33,6 @@ def test_divide_uneven():
 
 	# Assert
 	assert result == 2.5
+
+def test__circleArea():
+    assert CircleArea(-4) == "Error"
